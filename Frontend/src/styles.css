@@ -1,0 +1,177 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #1e293b;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.header h1 {
+    color: #1f4e79;
+    margin-bottom: 5px;
+}
+
+.header p {
+    color: #64748b;
+}
+
+.status {
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 10px 16px;
+    border-radius: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    color: #1f4e79;
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin: 14px 0 7px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+}
+
+button {
+    background: #1f4e79;
+    color: white;
+    border: none;
+    padding: 11px 17px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 5px 0;
+}
+
+button:hover {
+    background: #163b5c;
+}
+
+.skill-list {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.skill {
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 8px 12px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.remove {
+    background: #dc2626;
+    padding: 3px 8px;
+    border-radius: 50%;
+}
+
+.input-row {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.input-row input {
+    flex: 1;
+}
+
+.job {
+    border: 1px solid #e2e8f0;
+    padding: 18px;
+    border-radius: 9px;
+    margin: 15px 0;
+}
+
+.job h3 {
+    margin-top: 0;
+}
+
+.progress {
+    height: 9px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #16a34a;
+}
+
+.message {
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 14px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    overflow-wrap: anywhere;
+}
+
+.loading {
+    text-align: center;
+    margin-top: 100px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .input-row {
+        flex-direction: column;
+    }
+
+    .input-row input {
+        width: 100%;
+    }
+}
